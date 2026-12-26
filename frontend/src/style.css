@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI", "PT Root UI", ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #1c2430;
+  --color-muted: #5d6b7c;
+  --color-line: #e4e9f0;
+  --color-brand: #1f6f5b;
+  --color-brand-dark: #185646;
+  --color-sand: #f6f4ef;
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #f7f8fa;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
